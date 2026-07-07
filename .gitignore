@@ -1,0 +1,23 @@
+# Large data — never push
+*.vcf
+*.vcf.gz
+*.bed
+*.bim
+*.fam
+*.assoc.txt
+*.cXX.txt
+processed_data/
+results/
+
+# Logs: ignore folder but keep text logs
+logs/*
+!logs/*.txt
+!logs/*.log
+
+# Images (force-add plots when wanted)
+*.png
+
+# R / Mac junk
+.Rhistory
+.RData
+.DS_Store
