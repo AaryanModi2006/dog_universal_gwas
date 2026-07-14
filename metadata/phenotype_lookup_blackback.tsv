@@ -1,0 +1,723 @@
+VCF_ID	Breed	Sex	phenotype
+AfghanHound01	Afghan Hound	M	NA
+AfghanHound03	Afghan Hound	F	NA
+AfghanHound04	Afghan Hound	M	NA
+AiredaleTerrier01	Airedale Terrier	M	NA
+AiredaleTerrier02	Airedale Terrier	F	NA
+AiredaleTerrier05	Airedale Terrier	M	NA
+TA001	Airedale Terrier	M	NA
+AlaskanHusky01	Alaskan Husky	M	NA
+AlaskanHusky02	Alaskan Husky	M	NA
+AlaskanMalamute01	Alaskan Malamute	F	NA
+AlaskanMalamute02	Alaskan Malamute	F	NA
+AM007	Alaskan Malamute	M	NA
+Bern_AlpineDachsbracke	Alpine Dachsbracke	M	NA
+AmericanHairlessTerrier01	American Hairless Terrier	F	NA
+AndeanFox01	Andean Fox	F	NA
+AC023	Australian Cattle Dog	M	1
+AustralianCattleDog01	Australian Cattle Dog	F	1
+AustralianCattleDog02	Australian Cattle Dog	F	1
+AustralianCattleDog03	Australian Cattle Dog	F	1
+AR001	Australian Terrier	M	NA
+Basenji01	Basenji	M	NA
+Basenji02	Basenji	F	NA
+Basenji03	Basenji	F	NA
+CFA.118003	Basenji	M	NA
+BG064	Bavarian Hound (Bayerischer Gebirgsschweisshund)	M	2
+Beagle01	Beagle	M	NA
+Beagle02	Beagle	F	NA
+Beagle03	Beagle	F	NA
+Beagle04	Beagle	F	NA
+CFA.117995	Beagle	M	NA
+BeardedCollie01	Bearded Collie	F	NA
+BeardedCollie02	Bearded Collie	M	NA
+BeardedCollie03	Bearded Collie	M	NA
+BeardedCollie04	Bearded Collie	F	NA
+BeardedCollie05	Bearded Collie	M	NA
+BeardedCollie06	Bearded Collie	M	NA
+BeardedCollie07	Bearded Collie	M	NA
+BelgianMalinois01	Belgian Malinois	F	1
+BelgianMalinois02	Belgian Malinois	F	1
+BelgianMalinois03	Belgian Malinois	F	1
+MA0163	Belgian Malinois	F	1
+MA142	Belgian Malinois	M	1
+BelgianSheepdog01	Belgian Sheepdog	F	2
+BelgianSheepdog02	Belgian Sheepdog	M	2
+BelgianSheepdog03	Belgian Sheepdog	F	2
+BelgianSheepdog04	Belgian Sheepdog	F	2
+BelgianSheepdog05	Belgian Sheepdog	M	2
+BelgianSheepdog06	Belgian Sheepdog	M	2
+BelgianSheepdog07	Belgian Sheepdog	F	2
+BelgianTervuren01	Belgian Tervuren	F	1
+BelgianTervuren02	Belgian Tervuren	M	1
+BelgianTervuren03	Belgian Tervuren	F	1
+BelgianTervuren05	Belgian Tervuren	F	1
+BelgianTervuren06	Belgian Tervuren	M	1
+BelgianTervuren07	Belgian Tervuren	F	1
+BelgianTervuren08	Belgian Tervuren	M	1
+BelgianTervuren09	Belgian Tervuren	M	1
+BelgianTervuren10	Belgian Tervuren	F	1
+BelgianTervuren11	Belgian Tervuren	F	1
+BelgianTervuren04	Belgian Tervuren - See Other_Information	M	1
+BergerBlancSuisse01	Berger Blanc Suisse	M	1
+BergerPicard01	Berger Picard	F	1
+BergerPicard02	Berger Picard	F	1
+BergerPicard03	Berger Picard	F	1
+CFA.109670	Berger Picard	M	1
+BerneseMountainDog01	Bernese Mountain Dog	F	2
+BerneseMountainDog02	Bernese Mountain Dog	F	2
+BerneseMountainDog03	Bernese Mountain Dog	M	2
+BerneseMountainDog04	Bernese Mountain Dog	M	2
+BerneseMountainDog05	Bernese Mountain Dog	F	2
+BerneseMountainDog06	Bernese Mountain Dog	F	2
+BerneseMountainDog07	Bernese Mountain Dog	F	2
+BerneseMountainDog08	Bernese Mountain Dog	F	2
+BerneseMountainDog09	Bernese Mountain Dog	M	2
+BerneseMountainDog10	Bernese Mountain Dog	F	2
+BerneseMountainDog11	Bernese Mountain Dog	M	2
+BerneseMountainDog12	Bernese Mountain Dog	F	2
+BerneseMountainDog13	Bernese Mountain Dog	F	2
+BerneseMountainDog14	Bernese Mountain Dog	F	2
+BerneseMountainDog15	Bernese Mountain Dog	M	2
+BerneseMountainDog16	Bernese Mountain Dog	F	2
+BerneseMountainDog17	Bernese Mountain Dog	F	2
+BerneseMountainDog18	Bernese Mountain Dog	F	2
+Coonhound01	Black and Tan Coonhound	F	2
+BlackRussianTerrier01	Black Russian Terrier	F	2
+Bloodhound01	Bloodhound	F	NA
+BC0480	Border Collie	F	NA
+BC485	Border Collie	M	NA
+BC518	Border Collie	F	NA
+BC597	Border Collie	M	NA
+BorderCollie01	Border Collie	F	NA
+BorderCollie02	Border Collie	M	NA
+BorderCollie03	Border Collie	M	NA
+BorderCollie06	Border Collie	F	NA
+BorderCollie07	Border Collie	F	NA
+BorderCollie08	Border Collie	F	NA
+Helsinki_BC1028	Border Collie	M	NA
+Helsinki_BC1029	Border Collie	F	NA
+Helsinki_BC222	Border Collie	M	NA
+Helsinki_BC387	Border Collie	M	NA
+Helsinki_BC578	Border Collie	M	NA
+BorderTerrier01	Border Terrier	F	NA
+BorderTerrier02	Border Terrier	F	NA
+BorderTerrier03	Border Terrier	M	NA
+CFA.107838	Border Terrier	M	NA
+Borzoi01	Borzoi	F	NA
+BostonTerrier01	Boston Terrier	F	NA
+BouvierDesFlandres01	Bouvier des Flandres	F	1
+BouvierDesFlandres02	Bouvier des Flandres	M	1
+CFA.107836	Bouvier des Flandres	M	1
+Boxer01	Boxer	F	1
+BrittanySpaniel01	Brittany	M	1
+BT1021	Bull Terrier	F	NA
+BullTerrier01	Bull Terrier	F	NA
+BullTerrier02	Bull Terrier	M	NA
+BullTerrier03	Bull Terrier	M	NA
+BullTerrier04	Bull Terrier	M	NA
+BullTerrier05	Bull Terrier	M	NA
+BullTerrier06	Bull Terrier	F	NA
+BullTerrier07	Bull Terrier	M	NA
+BullTerrier08	Bull Terrier	M	NA
+Bulldog01	Bulldog	F	NA
+BU002	Bullmastiff	M	1
+CE073	Cairn Terrier	F	1
+CaneCorso01	Cane Corso	F	NA
+CarolinaDog01	Carolina Dog	F	NA
+CaucasianOvcharka01	Caucasian Ovcharka	F	NA
+CK006	Cavalier King Charles Spaniel	F	NA
+CK023	Cavalier King Charles Spaniel	F	NA
+CFA.109671	Chesapeake Bay Retriever	M	1
+Chihuahua01	Chihuahua	F	NA
+Chihuahua03	Chihuahua	M	NA
+Chihuahua05	Chihuahua	M	NA
+ChineseCrested01	Chinese Crested	M	NA
+ChineseCrested05	Chinese Crested	M	NA
+ChineseIndigenousDog01	Chinese Indigenous Dog	F	NA
+ChineseIndigenousDog02	Chinese Indigenous Dog	M	NA
+ChineseIndigenousDog03	Chinese Indigenous Dog	F	NA
+ChineseIndigenousDog04	Chinese Indigenous Dog	F	NA
+ChineseIndigenousDog05	Chinese Indigenous Dog	M	NA
+ChineseIndigenousDog06	Chinese Indigenous Dog	M	NA
+ChineseIndigenousDog07	Chinese Indigenous Dog	F	NA
+ChineseIndigenousDog08	Chinese Indigenous Dog	M	NA
+ChineseIndigenousDog09	Chinese Indigenous Dog	M	NA
+ChineseIndigenousDog10	Chinese Indigenous Dog	F	NA
+ChineseIndigenousDog11	Chinese Indigenous Dog	F	NA
+ChineseIndigenousDog12	Chinese Indigenous Dog	M	NA
+ChineseIndigenousDog13	Chinese Indigenous Dog	F	NA
+ChineseIndigenousDog14	Chinese Indigenous Dog	M	NA
+ChineseIndigenousDog15	Chinese Indigenous Dog	M	NA
+NGSDOG024	Chinese Shar-Pei	M	1
+NGSDOG025	Chinese Shar-Pei	M	1
+Chinook01	Chinook	F	1
+ChongqingDog01	Chongqing Dog	M	NA
+ChowChow01	Chow Chow	F	NA
+ChowChow02	Chow Chow	F	NA
+ChowChow03	Chow Chow	M	NA
+CW011	Chow Chow	F	NA
+ClumberSpaniel01	Clumber Spaniel	M	1
+CockerSpanielAmerican01	Cocker Spaniel (American)	F	NA
+CockerSpanielAmerican02	Cocker Spaniel (American)	M	NA
+CockerSpanielAmerican03	Cocker Spaniel (American)	M	NA
+CockerSpanielAmerican04	Cocker Spaniel (American)	F	NA
+CockerSpanielAmerican05	Cocker Spaniel (American)	F	NA
+CockerSpanielAmerican06	Cocker Spaniel (American)	M	NA
+Coyote01	Coyote	M	NA
+Coyote02	Coyote	M	NA
+Coyote03	Coyote	M	NA
+CR039	Curly-Coated Retriever	F	NA
+CFA.107835	Dachshund	M	NA
+CFA.109668	Dachshund	M	NA
+Dachshund01	Dachshund	M	NA
+DH0117	Dachshund	M	NA
+DH126	Dachshund	F	NA
+DAL162K1	Dalmatian	M	1
+Dalmatian01	Dalmatian	F	1
+Dhole01	Dhole	F	NA
+Dingo01	Dingo	M	NA
+DO242	Doberman Pinscher	F	NA
+Doberman01	Doberman Pinscher	F	NA
+Doberman02	Doberman Pinscher	M	NA
+Doberman03	Doberman Pinscher	F	NA
+Doberman04	Doberman Pinscher	M	NA
+EastSiberianLaika01	East Siberian Laika	F	NA
+Elo01	Elo	M	NA
+CockerSpanielEnglish01	English Cocker Spaniel	M	NA
+CockerSpanielEnglish02	English Cocker Spaniel	M	NA
+CockerSpanielEnglish03	English Cocker Spaniel	F	NA
+CockerSpanielEnglish04	English Cocker Spaniel	M	NA
+CockerSpanielEnglish05	English Cocker Spaniel	F	NA
+CP003	English Cocker Spaniel	M	NA
+CFA.105990	English Setter	F	1
+CFA.117996	English Setter	M	1
+EnglishSetter01	English Setter	M	1
+EnglishSpringerSpaniel01	English Springer Spaniel	M	2
+EnglishSpringerSpaniel03	English Springer Spaniel	M	2
+EntlebucherSennenhund01	Entlebucher Sennenhund	M	2
+EntlebucherSennenhund02	Entlebucher Sennenhund	M	2
+EntlebucherSennenhund03	Entlebucher Sennenhund	M	2
+EntlebucherSennenhund04	Entlebucher Sennenhund	M	2
+EntlebucherSennenhund05	Entlebucher Sennenhund	M	2
+EntlebucherSennenhund06	Entlebucher Sennenhund	M	2
+EntlebucherSennenhund07	Entlebucher Sennenhund	M	2
+EntlebucherSennenhund08	Entlebucher Sennenhund	M	2
+Eurasier01	Eurasier	F	NA
+Eurasier02	Eurasier	M	NA
+CFA.107833	Field Spaniel	M	NA
+FinnishLapphund01	Finnish Lapphund	M	NA
+FlatcoatedRetriever01	Flat-Coated Retriever	F	2
+FlatcoatedRetriever02	Flat-Coated Retriever	F	2
+FlatcoatedRetriever03	Flat-Coated Retriever	F	2
+FonniDog01	Fonni's Dog	F	2
+FB065	French Bulldog	M	NA
+FrenchBulldog01	French Bulldog	M	NA
+JT007	German Hunting Terrier	M	NA
+DS043	German Shepherd Dog	F	2
+DS051	German Shepherd Dog	F	2
+DS053	German Shepherd Dog	M	2
+GermanShepherd01	German Shepherd Dog	F	2
+GermanShepherd02	German Shepherd Dog	F	2
+GermanShepherd03	German Shepherd Dog	M	2
+GermanShepherd04	German Shepherd Dog	F	2
+GermanShepherd05	German Shepherd Dog	F	2
+GermanShepherd06	German Shepherd Dog	F	2
+GermanShepherd07	German Shepherd Dog	M	2
+GermanShepherd08	German Shepherd Dog	M	2
+GermanShepherd09	German Shepherd Dog	M	2
+GermanShepherd10	German Shepherd Dog	M	2
+GermanShepherd11	German Shepherd Dog	M	2
+GermanShepherd12	German Shepherd Dog	M	2
+GermanWirehairedPointer01	German Wirehaired Pointer	F	NA
+GoldenJackal01	Golden Jackal	F	NA
+140447_S11	Golden Retriever	M	1
+164612_S9	Golden Retriever	M	1
+172384_S14	Golden Retriever	F	1
+173006_S10	Golden Retriever	F	1
+175885_S12	Golden Retriever	F	1
+91072_S13	Golden Retriever	F	1
+GoldenRetriever01	Golden Retriever	M	1
+GoldenRetriever02	Golden Retriever	M	1
+GoldenRetriever03	Golden Retriever	M	1
+GoldenRetriever04	Golden Retriever	M	1
+GoldenRetriever05	Golden Retriever	M	1
+GoldenRetriever06	Golden Retriever	M	1
+GoldenRetriever07	Golden Retriever	M	1
+GoldenRetriever08	Golden Retriever	F	1
+GoldenRetriever09	Golden Retriever	F	1
+GoldenRetriever10	Golden Retriever	F	1
+GoldenRetriever11	Golden Retriever	M	1
+GoldenRetriever12	Golden Retriever	M	1
+GoldenRetriever13	Golden Retriever	M	1
+GR0892	Golden Retriever	M	1
+CFA.109672	Gordon Setter	F	2
+GordonSetter01	Gordon Setter	F	2
+CFA.107837	Great Dane	M	NA
+CFA.117997	Great Dane	F	NA
+DD116	Great Dane	M	NA
+GreatDane01	Great Dane	F	NA
+GreatDane02	Great Dane	F	NA
+GreatPyrenees01	Great Pyrenees	M	1
+CFA.107841	Greater Swiss Mountain Dog	M	2
+GreaterSwissMountainDog01	Greater Swiss Mountain Dog	M	2
+GreenlandDog01	Greenland Dog	F	NA
+Wolf01	Grey Wolf	F	NA
+Wolf02	Grey Wolf	F	NA
+Wolf03	Grey Wolf	F	NA
+Wolf04	Grey Wolf	F	NA
+Wolf05	Grey Wolf	F	NA
+Wolf06	Grey Wolf	F	NA
+Wolf07	Grey Wolf	F	NA
+Wolf08	Grey Wolf	M	NA
+Wolf18	Grey Wolf	M	NA
+Wolf19	Grey Wolf	M	NA
+Wolf20	Grey Wolf	F	NA
+Wolf21	Grey Wolf	M	NA
+Wolf22	Grey Wolf	F	NA
+Wolf23	Grey Wolf	F	NA
+Wolf24	Grey Wolf	F	NA
+Wolf27	Grey Wolf	F	NA
+Wolf28	Grey Wolf	F	NA
+Wolf29	Grey Wolf	M	NA
+Wolf30	Grey Wolf	M	NA
+Wolf31	Grey Wolf	F	NA
+Wolf32	Grey Wolf	M	NA
+Wolf33	Grey Wolf	M	NA
+Wolf34	Grey Wolf	M	NA
+Wolf35	Grey Wolf	F	NA
+Wolf36	Grey Wolf	M	NA
+Wolf37	Grey Wolf	M	NA
+Wolf38	Grey Wolf	M	NA
+WolfTibetan01	Grey Wolf (Canis Lupus chanco)	M	NA
+WolfTibetan02	Grey Wolf (Canis Lupus chanco)	F	NA
+WolfTibetan03	Grey Wolf (Canis Lupus chanco)	F	NA
+WolfTibetan04	Grey Wolf (Canis Lupus chanco)	M	NA
+WolfTibetan05	Grey Wolf (Canis Lupus chanco)	M	NA
+WolfTibetan06	Grey Wolf (Canis Lupus chanco)	M	NA
+WolfTibetan07	Grey Wolf (Canis Lupus chanco)	F	NA
+WolfTibetan08	Grey Wolf (Canis Lupus chanco)	M	NA
+Greyhound01	Greyhound	F	NA
+Greyhound02	Greyhound	M	NA
+Greyhound03	Greyhound	M	NA
+Greyhound04	Greyhound	M	NA
+Greyhound05	Greyhound	F	NA
+Greyhound06	Greyhound	M	NA
+Greyhound07	Greyhound	F	NA
+Greyhound08	Greyhound	F	NA
+GY432	Greyhound	F	NA
+GS104	Grossspitz	F	NA
+Heideterrier01	Heideterrier	F	NA
+HW1706	Hovawart	F	NA
+Wolf39	Iberian Wolf (Canis lupus signatus)	F	NA
+IrishSetter01	Irish Setter	F	1
+CFA.117998	Irish Terrier	M	1
+IrishTerrier01	Irish Terrier	M	1
+IrishWaterSpaniel01	Irish Water Spaniel	F	1
+IrishWaterSpaniel02	Irish Water Spaniel	M	1
+IrishWaterSpaniel03	Irish Water Spaniel	F	1
+IrishWolfhound01	Irish Wolfhound	F	NA
+IstrianShorthairedHound01	Istrian Shorthaired Hound	F	1
+ItalianGreyhound01	Italian Greyhound	M	NA
+ItalianGreyhound02	Italian Greyhound	F	NA
+JackRussellTerrier02	Jack Russell Terrier	M	NA
+JackRussellTerrier03	Jack Russell Terrier	F	NA
+JackRussellTerrier04	Jack Russell Terrier	F	NA
+JackRussellTerrier05	Jack Russell Terrier	M	NA
+Jamthund01	Jamthund	M	1
+Jindo01	Jindo	M	1
+Keeshond01	Keeshond	F	NA
+KerryBlueTerrier02	Kerry Blue Terrier	F	NA
+Komondor01	Komondor	M	1
+Kromfohrlander01	Kromfohrländer	M	1
+VillDog_China10	Kunming Dog	F	NA
+VillDog_China11	Kunming Dog	F	NA
+VillDog_China12	Kunming Dog	F	NA
+VillDog_China13	Kunming Dog	F	NA
+VillDog_China14	Kunming Dog	F	NA
+VillDog_China15	Kunming Dog	M	NA
+VillDog_China16	Kunming Dog	M	NA
+149323_S6	Labrador Retriever	F	NA
+152721_S5	Labrador Retriever	F	NA
+160822_S4	Labrador Retriever	F	NA
+172281_S2	Labrador Retriever	M	NA
+172724_S8	Labrador Retriever	M	NA
+173486_S3	Labrador Retriever	M	NA
+87125_S1	Labrador Retriever	M	NA
+91317_S7	Labrador Retriever	M	NA
+CFA.117999	Labrador Retriever	M	NA
+LA2443	Labrador Retriever	M	NA
+LabradorRetriever01	Labrador Retriever	M	NA
+LabradorRetriever02	Labrador Retriever	M	NA
+LabradorRetriever03	Labrador Retriever	M	NA
+LabradorRetriever04	Labrador Retriever	F	NA
+LabradorRetriever05	Labrador Retriever	M	NA
+LabradorRetriever06	Labrador Retriever	M	NA
+LabradorRetriever07	Labrador Retriever	F	NA
+LabradorRetriever08	Labrador Retriever	M	NA
+LabradorRetriever10	Labrador Retriever	F	NA
+LabradorRetriever12	Labrador Retriever	M	NA
+LabradorRetriever13	Labrador Retriever	F	NA
+LR04989	Labrador Retriever	M	NA
+PER00167	Labrador Retriever	M	NA
+PER00177	Labrador Retriever	M	NA
+LagottoRomagnolo01	Lagotto Romagnolo	M	1
+LagottoRomagnolo02	Lagotto Romagnolo	M	1
+LagottoRomagnolo03	Lagotto Romagnolo	F	1
+LagottoRomagnolo04	Lagotto Romagnolo	M	1
+LR1030	Lagotto Romagnolo	M	1
+Landseer01	Landseer	M	1
+LapponianHerder01	Lapponian Herder	M	NA
+Leonberger01	Leonberger	F	NA
+Lowchen01	Lowchen	M	NA
+EnglishMastiff01	Mastiff (English)	F	NA
+EnglishMastiff02	Mastiff (English)	M	NA
+BT007	Miniature Bull Terrier	M	NA
+BAN00024	Miniature Poodle	M	NA
+MiniaturePoodle01	Miniature Poodle	F	NA
+MiniatureSchnauzer01	Miniature Schnauzer	F	NA
+MS04563	Miniature Schnauzer	F	NA
+MS04593	Miniature Schnauzer	F	NA
+C3549	MIX: American Cocker Spaniel and Beagle	F	NA
+C750	MIX: American Cocker Spaniel and Beagle	F	NA
+C783	MIX: American Cocker Spaniel and Beagle	F	NA
+CFA.118000	MIX: Dachsund	M	NA
+GR1078	MIX: Golden Retriever	F	NA
+MIX_KerryBlueTerrier_Beagle01	MIX: Kerry Blue Terrier and Beagle	M	NA
+LA2382	MIX: Labrador Retriever	F	NA
+A168	MIX: Miniature Schnauzer and Beagle	F	NA
+MI016	MIX: Mixed Breed	F	NA
+MixedBreed07	MIX: Siberian Husky	F	NA
+MixedBreed06	MIX: Tibetan Mastiff	M	NA
+NewGuineaSingingDog01	New Guinea Singing Dog	M	NA
+NGSD1	New Guinea Singing Dog	M	NA
+NGSD2	New Guinea Singing Dog	M	NA
+NGSD3	New Guinea Singing Dog	M	NA
+IndigenousDogNigeria01	Nigerian Indigenous Dog	F	NA
+IndigenousDogNigeria02	Nigerian Indigenous Dog	F	NA
+IndigenousDogNigeria03	Nigerian Indigenous Dog	M	NA
+IndigenousDogNigeria04	Nigerian Indigenous Dog	M	NA
+NorwegianElkhound01	Norwegian Elkhound	M	2
+NorwegianElkhound02	Norwegian Elkhound	F	2
+NorwegianLundehund01	Norwegian Lundehund	M	NA
+NorwegianLundehund02	Norwegian Lundehund	F	NA
+NorwegianLundehund03	Norwegian Lundehund	F	NA
+NW062	Norwich Terrier	F	NA
+NW152	Norwich Terrier	F	NA
+NW206	Norwich Terrier	F	NA
+NW255	Norwich Terrier	M	NA
+NovaScotiaDuckTollingRetriever01	Nova Scotia Duck Tolling Retriever	M	1
+Pekingese01	Pekingese	F	NA
+PembrokeWelshCorgi01	Pembroke Welsh Corgi	M	NA
+PembrokeWelshCorgi02	Pembroke Welsh Corgi	F	NA
+PembrokeWelshCorgi03	Pembroke Welsh Corgi	F	NA
+PeruvianHairless01	Peruvian Inca Orchid	M	NA
+PetitBassetGriffonVendeen01	Petit Basset Griffon Vendeen	M	1
+EnglishPointer01	Pointer (English)	M	NA
+EnglishPointer02	Pointer (English)	F	NA
+Pomeranian01	Pomeranian	M	NA
+PL116	Poodle unspecified variety	F	NA
+PortuguesePodengo01	Portuguese Podengo	M	1
+PortugueseWaterDog01	Portuguese Water Dog	F	NA
+PortugueseWaterDog02	Portuguese Water Dog	F	NA
+PortugueseWaterDog03	Portuguese Water Dog	F	NA
+PortugueseWaterDog04	Portuguese Water Dog	F	NA
+PortugueseWaterDog05	Portuguese Water Dog	M	NA
+PortugueseWaterDog06	Portuguese Water Dog	F	NA
+PortugueseWaterDog07	Portuguese Water Dog	M	NA
+PortugueseWaterDog08	Portuguese Water Dog	M	NA
+PortugueseWaterDog09	Portuguese Water Dog	M	NA
+PortugueseWaterDog10	Portuguese Water Dog	M	NA
+PortugueseWaterDog11	Portuguese Water Dog	F	NA
+Pug01	Pug	M	NA
+Pug02	Pug	M	NA
+Pug03	Pug	M	NA
+Pug04	Pug	F	NA
+Pug05	Pug	M	NA
+QingchuanDog01	Qingchuan Dog	M	NA
+Wolf25	Red Wolf	F	NA
+Wolf26	Red Wolf	F	NA
+RhodesianRidgeback01	Rhodesian Ridgeback	F	1
+RhodesianRidgeback02	Rhodesian Ridgeback	F	1
+RhodesianRidgeback03	Rhodesian Ridgeback	F	1
+RhodesianRidgeback04	Rhodesian Ridgeback	F	1
+RR098	Rhodesian Ridgeback	F	1
+165414_S20	Rottweiler	F	2
+168979_S18	Rottweiler	M	2
+171515_S19	Rottweiler	M	2
+AND10232010_S17	Rottweiler	F	2
+LEW02122013_S15	Rottweiler	F	2
+Rottweiler01	Rottweiler	F	2
+Rottweiler02	Rottweiler	M	2
+Rottweiler03	Rottweiler	F	2
+Rottweiler04	Rottweiler	F	2
+WS42321902_S16	Rottweiler	F	2
+SaintBernard01	Saint Bernard	F	1
+SaintBernard02	Saint Bernard	M	1
+Saluki01	Saluki	F	NA
+Saluki02	Saluki	M	NA
+Saluki03	Saluki	M	NA
+Samoyed01	Samoyed	F	1
+Samoyed02	Samoyed	F	1
+ScottishDeerhound01	Scottish Deerhound	M	2
+ScottishTerrier01	Scottish Terrier	F	NA
+ScottishTerrier02	Scottish Terrier	M	NA
+ScottishTerrier03	Scottish Terrier	F	NA
+ScottishTerrier04	Scottish Terrier	F	NA
+ShetlandSheepdog01	Shetland Sheepdog	F	NA
+ShetlandSheepdog02	Shetland Sheepdog	M	NA
+SS004	Shetland Sheepdog	F	NA
+CFA.107839	Shiba Inu	F	NA
+ShibaInu01	Shiba Inu	M	NA
+PER00751	Shih Tzu	M	NA
+SiberianHusky01	Siberian Husky	F	2
+SiberianHusky02	Siberian Husky	M	2
+SiberianHusky04	Siberian Husky	M	2
+SY046	Siberian Husky	M	2
+Sloughi01	Sloughi	F	1
+Sloughi02	Sloughi	M	1
+Sloughi03	Sloughi	M	1
+Sloughi04	Sloughi	M	1
+SoftCoatedWheatenTerrier01	Soft Coated Wheaten Terrier	F	1
+SoftCoatedWheatenTerrier02	Soft Coated Wheaten Terrier	M	1
+SoftCoatedWheatenTerrier03	Soft Coated Wheaten Terrier	F	1
+SoftCoatedWheatenTerrier04	Soft Coated Wheaten Terrier	F	1
+SpanishGalgo01	Spanish Galgo	F	NA
+SpanishWaterDog01	Spanish Water Dog	M	NA
+CFA.109669	Spinone Italiano	F	1
+CFA.107842	Standard Poodle	F	NA
+StandardPoodle01	Standard Poodle	F	NA
+StandardPoodle02	Standard Poodle	M	NA
+StandardPoodle03	Standard Poodle	M	NA
+CFA.107834	Standard Schnauzer	M	NA
+CFA.118001	Standard Schnauzer	M	NA
+CFA.118002	Standard Schnauzer	F	NA
+StandardSchnauzer01	Standard Schnauzer	M	NA
+SwedishLapphund01	Swedish Lapphund	F	NA
+TibetanMastiff01	Tibetan Mastiff	M	NA
+TibetanMastiff02	Tibetan Mastiff - China	M	NA
+TibetanMastiff03	Tibetan Mastiff - China	F	NA
+TibetanMastiff04	Tibetan Mastiff - China	F	NA
+TibetanMastiff05	Tibetan Mastiff - China	F	NA
+TibetanMastiff06	Tibetan Mastiff - China	M	NA
+TibetanMastiff07	Tibetan Mastiff - China	M	NA
+TibetanMastiff08	Tibetan Mastiff - China	F	NA
+TibetanMastiff09	Tibetan Mastiff - China	F	NA
+TibetanMastiff10	Tibetan Mastiff - China	F	NA
+TibetanMastiff11	Tibetan Mastiff - China	F	NA
+TibetanTerrier01	Tibetan Terrier	M	NA
+TibetanTerrier02	Tibetan Terrier	M	NA
+Tornjak01	Tornjak	M	1
+ToyPoodle01	Toy Poodle	F	NA
+VillDog_China17	UNKNOWN - Entered into SRA as Kunming Dog but clusters with Belgian Malinois	M	NA
+VillDog_China18	UNKNOWN - Entered into SRA as Kunming Dog but clusters with Belgian Malinois	M	NA
+VillDog_China19	UNKNOWN - Entered into SRA as Kunming Dog but clusters with Belgian Malinois	M	NA
+UnknownBreed09	UNKNOWN - Marked American Staffordshire Terrier and clusters with Staffordshire Bull Terriers - Possible Mixed Breed	M	NA
+KunmingDog01	UNKNOWN - Marked as Kunming Dog but clusters outside Kunming Dog and German Shepherd Dog clade	M	NA
+UnknownBreed11	UNKNOWN - Marked Australian Shepherd but clusters with Australian Cattle Dog	F	NA
+UnknownBreed05	UNKNOWN - Marked Australian Terrier and clusters with Clumber Spaniels - Possible Mixed Breed	M	NA
+BH003	UNKNOWN - Marked Basset Hound but doesn't cluster completely, possible mixed breed	F	NA
+UnknownBreed04	UNKNOWN - Marked Bassett Hound but clusters with Xiasi/Chongqing dogs outside of the Chow Chow clade	F	NA
+UnknownBreed02	UNKNOWN - Marked Border Collie but clusters outside Toy Spaniel clade	F	NA
+UnknownBreed10	UNKNOWN - Marked Cavalier King Charles Spaniel but clusters outside Toy Spaniel clade	F	NA
+UnknownBreed07	UNKNOWN - Marked Dogue De Bordeaux but doesn't cluster completely, possible mixed breed	F	NA
+JR0034	UNKNOWN - Marked Jack Russell Terrer but outside Lakeland Terrier, Smooth Fox Terrier and Wire Fox Terrier clade	M	NA
+UnknownBreed03	UNKNOWN - Marked Portuguese Pointer and clusters with Dogue De Bordeaux	F	NA
+WGS-76N	UNKNOWN - Marked Unknown breed but clusters with American Staffordshire Terrier	F	NA
+406434N	UNKNOWN - Marked Unknown breed but clusters with Shih Tzu	F	NA
+UnknownBreed13	UNKNOWN - Marked Unknown clusters near German Shepherd Dog	M	NA
+UnknownBreed12	UNKNOWN - Marked Unknown clusters near Great Pyrenees	M	NA
+AF14-170_S13	UNKNOWN - Marked Wirehaired Pointing Griffon but clusters with German Wirehaired Pointer	M	NA
+AF14-259_S12	UNKNOWN - Marked Wirehaired Pointing Griffon but clusters with German Wirehaired Pointer	M	NA
+AF14-260_S7	UNKNOWN - Marked Wirehaired Pointing Griffon but clusters with German Wirehaired Pointer	F	NA
+AF14-296_S9	UNKNOWN - Marked Wirehaired Pointing Griffon but clusters with German Wirehaired Pointer	M	NA
+AF14-297_S10	UNKNOWN - Marked Wirehaired Pointing Griffon but clusters with German Wirehaired Pointer	M	NA
+AF15-019_S2	UNKNOWN - Marked Wirehaired Pointing Griffon but clusters with German Wirehaired Pointer	M	NA
+AF15-074_S4	UNKNOWN - Marked Wirehaired Pointing Griffon but clusters with German Wirehaired Pointer	M	NA
+AF15-098_S11	UNKNOWN - Marked Wirehaired Pointing Griffon but clusters with German Wirehaired Pointer	M	NA
+NA13-359_S6	UNKNOWN - Marked Wirehaired Pointing Griffon but clusters with German Wirehaired Pointer	M	NA
+NA14-125_S8	UNKNOWN - Marked Wirehaired Pointing Griffon but clusters with German Wirehaired Pointer	M	NA
+NA14-126_S5	UNKNOWN - Marked Wirehaired Pointing Griffon but clusters with German Wirehaired Pointer	F	NA
+BAN00143	UNKNOWN - Marked Yorkshire Terrier but clusters with Silky Terrier	F	NA
+IndigenousDogVietnam01	Vietnamese Indigenous Dog	M	NA
+IndigenousDogVietnam02	Vietnamese Indigenous Dog	M	NA
+IndigenousDogVietnam03	Vietnamese Indigenous Dog	M	NA
+IndigenousDogVietnam04	Vietnamese Indigenous Dog	M	NA
+IndigenousDogVietnam05	Vietnamese Indigenous Dog	F	NA
+VillDog_Australia01	Village Dog - Aboriginal Camp Dog	F	NA
+VillDog_Borneo01	Village Dog - Borneo	M	NA
+VillDog_Borneo02	Village Dog - Borneo	F	NA
+VillDog_Borneo03	Village Dog - Borneo	M	NA
+VillDog_China01	Village Dog - China	F	NA
+VillDog_China02	Village Dog - China	F	NA
+VillDog_China03	Village Dog - China	F	NA
+VillDog_China04	Village Dog - China	F	NA
+VillDog_China05	Village Dog - China	M	NA
+VillDog_China06	Village Dog - China	M	NA
+VillDog_China07	Village Dog - China	F	NA
+VillDog_China08	Village Dog - China	F	NA
+VillDog_China09	Village Dog - China	F	NA
+VillDog_China20	Village Dog - China	M	NA
+VillDog_China21	Village Dog - China	M	NA
+VillDog_China22	Village Dog - China	F	NA
+VillDog_China23	Village Dog - China	M	NA
+VillDog_China24	Village Dog - China	F	NA
+VillDog_China25	Village Dog - China	F	NA
+VillDog_China26	Village Dog - China	M	NA
+VillDog_China27	Village Dog - China	M	NA
+VillDog_China28	Village Dog - China	F	NA
+VillDog_China29	Village Dog - China	F	NA
+VillDog_China30	Village Dog - China	M	NA
+VillDog_China31	Village Dog - China	M	NA
+VillDog_China32	Village Dog - China	F	NA
+VillDog_China33	Village Dog - China	F	NA
+VillDog_China34	Village Dog - China	F	NA
+VillDog_China35	Village Dog - China	F	NA
+VillDog_China36	Village Dog - China	F	NA
+VillDog_China37	Village Dog - China	M	NA
+VillDog_China38	Village Dog - China	M	NA
+VillDog_China39	Village Dog - China	M	NA
+VillDog_China40	Village Dog - China	F	NA
+VillDog_China41	Village Dog - China	F	NA
+VillDog_China42	Village Dog - China	F	NA
+VillDog_China43	Village Dog - China	F	NA
+VillDog_China44	Village Dog - China	F	NA
+VillDog_China45	Village Dog - China	F	NA
+VillDog_China46	Village Dog - China	M	NA
+VillDog_China47	Village Dog - China	M	NA
+VillDog_China48	Village Dog - China	F	NA
+VillDog_China49	Village Dog - China	M	NA
+VillDog_China50	Village Dog - China	M	NA
+VillDog_China51	Village Dog - China	M	NA
+VillDog_China52	Village Dog - China	F	NA
+VillDog_Egypt01	Village Dog - Egypt	M	NA
+VillDog_Egypt02	Village Dog - Egypt	M	NA
+VillDog_India01	Village Dog - India	M	NA
+VillDog_India02	Village Dog - India	M	NA
+VillDog_India03	Village Dog - India	M	NA
+VillDog_India04	Village Dog - India	M	NA
+VillDog_India05	Village Dog - India	F	NA
+VillDog_Lebanon01	Village Dog - Lebanon	M	NA
+VillDog_Lebanon02	Village Dog - Lebanon	M	NA
+VillDog_Lebanon03	Village Dog - Lebanon	F	NA
+VillDog_Namibia01	Village Dog - Namibia	M	NA
+VillDog_Namibia02	Village Dog - Namibia	F	NA
+VillDog_Namibia03	Village Dog - Namibia	M	NA
+VillDog_PapuaNG01	Village Dog - Papua New Guinea	F	NA
+VillDog_PapuaNG02	Village Dog - Papua New Guinea	F	NA
+VillDog_PapuaNG03	Village Dog - Papua New Guinea	M	NA
+PT49	Village Dog - Portugal	M	NA
+VillDog_Portugal01	Village Dog - Portugal	F	NA
+VillDog_Portugal02	Village Dog - Portugal	M	NA
+VillDog_Qatar01	Village Dog - Qatar	F	NA
+VillDog_Qatar02	Village Dog - Qatar	M	NA
+VillDog_Africa01	Village Dog - Sub-Saharan Africa	F	NA
+VillDog_Taiwan01	Village Dog - Taiwan	F	NA
+VillDog_Vietnam01	Village Dog - Vietnam	F	NA
+VillDog_Vietnam02	Village Dog - Vietnam	F	NA
+VillDog_Vietnam03	Village Dog - Vietnam	M	NA
+VillDog_Vietnam04	Village Dog - Vietnam	F	NA
+VillDog_Vietnam05	Village Dog - Vietnam	M	NA
+VillDog_Vietnam06	Village Dog - Vietnam	M	NA
+Vizsla01	Vizsla	F	1
+WE006	Weimaraner	F	1
+WestHighlandWhiteTerr01	West Highland White Terrier	F	1
+WestHighlandWhiteTerr02	West Highland White Terrier	F	1
+WestHighlandWhiteTerr03	West Highland White Terrier	M	1
+WestHighlandWhiteTerr04	West Highland White Terrier	F	1
+WestHighlandWhiteTerr05	West Highland White Terrier	F	1
+WestHighlandWhiteTerr06	West Highland White Terrier	F	1
+WestHighlandWhiteTerr08	West Highland White Terrier	F	1
+WestHighlandWhiteTerr09	West Highland White Terrier	F	1
+WW174	West Highland White Terrier	F	1
+WW362	West Highland White Terrier	M	1
+WW558	West Highland White Terrier	F	1
+Whippet01	Whippet	M	NA
+AlaskanWolf	Wolf	F	NA
+AlgonquinWolf13467	Wolf	M	NA
+AlgonquinWolf13470	Wolf	F	NA
+QuebecWolf	Wolf	F	NA
+WO001_895	Wolf	F	NA
+WO002_732	Wolf	M	NA
+WO003_636	Wolf	F	NA
+Wolf40	Wolf	F	NA
+Wolf41	Wolf	M	NA
+Wolf42	Wolf	F	NA
+XiasiDog01	Xiasi Dog	M	1
+MexicanHairless01	Xoloitzcuintli	M	NA
+Xoloitzcuintli01	Xoloitzcuintli	M	NA
+BAN00032	Yorkshire Terrier	F	NA
+BAN00041	Yorkshire Terrier	M	NA
+BAN00079	Yorkshire Terrier	M	NA
+BAN00127	Yorkshire Terrier	F	NA
+BAN00133	Yorkshire Terrier	M	NA
+BAN00136	Yorkshire Terrier	M	NA
+BAN00150	Yorkshire Terrier	F	NA
+BAN00183	Yorkshire Terrier	F	NA
+BAN00235	Yorkshire Terrier	M	NA
+BAN00283	Yorkshire Terrier	M	NA
+BAN00289	Yorkshire Terrier	M	NA
+BAN00315	Yorkshire Terrier	M	NA
+BAN00368	Yorkshire Terrier	M	NA
+BAN00380	Yorkshire Terrier	M	NA
+BAN00437	Yorkshire Terrier	F	NA
+BAN00449	Yorkshire Terrier	M	NA
+BAN00461	Yorkshire Terrier	M	NA
+PER00016	Yorkshire Terrier	F	NA
+PER00018	Yorkshire Terrier	M	NA
+PER00025	Yorkshire Terrier	M	NA
+PER00061	Yorkshire Terrier	F	NA
+PER00064	Yorkshire Terrier	F	NA
+PER00075	Yorkshire Terrier	F	NA
+PER00107	Yorkshire Terrier	M	NA
+PER00138	Yorkshire Terrier	M	NA
+PER00142	Yorkshire Terrier	M	NA
+PER00144	Yorkshire Terrier	M	NA
+PER00152	Yorkshire Terrier	F	NA
+PER00204	Yorkshire Terrier	F	NA
+PER00226	Yorkshire Terrier	M	NA
+PER00259	Yorkshire Terrier	F	NA
+PER00274	Yorkshire Terrier	M	NA
+PER00313	Yorkshire Terrier	M	NA
+PER00314	Yorkshire Terrier	F	NA
+PER00321	Yorkshire Terrier	M	NA
+PER00324	Yorkshire Terrier	F	NA
+PER00327	Yorkshire Terrier	M	NA
+PER00344	Yorkshire Terrier	M	NA
+PER00361	Yorkshire Terrier	M	NA
+PER00393	Yorkshire Terrier	F	NA
+PER00394	Yorkshire Terrier	M	NA
+PER00408	Yorkshire Terrier	M	NA
+PER00409	Yorkshire Terrier	F	NA
+PER00425	Yorkshire Terrier	M	NA
+PER00429	Yorkshire Terrier	M	NA
+PER00438	Yorkshire Terrier	M	NA
+PER00449	Yorkshire Terrier	F	NA
+PER00454	Yorkshire Terrier	M	NA
+PER00462	Yorkshire Terrier	M	NA
+PER00465	Yorkshire Terrier	M	NA
+PER00481	Yorkshire Terrier	M	NA
+PER00484	Yorkshire Terrier	F	NA
+PER00550	Yorkshire Terrier	M	NA
+PER00594	Yorkshire Terrier	F	NA
+PER00602	Yorkshire Terrier	M	NA
+PER00605	Yorkshire Terrier	M	NA
+PER00606	Yorkshire Terrier	M	NA
+PER00607	Yorkshire Terrier	M	NA
+PER00622	Yorkshire Terrier	M	NA
+PER00626	Yorkshire Terrier	M	NA
+PER00640	Yorkshire Terrier	M	NA
+PER00642	Yorkshire Terrier	F	NA
+PER00646	Yorkshire Terrier	F	NA
+PER00650	Yorkshire Terrier	M	NA
+PER00658	Yorkshire Terrier	M	NA
+PER00738	Yorkshire Terrier	M	NA
+PER00739	Yorkshire Terrier	F	NA
+PER00747	Yorkshire Terrier	F	NA
+PER00750	Yorkshire Terrier	M	NA
+PER00758	Yorkshire Terrier	F	NA
+PER00777	Yorkshire Terrier	M	NA
+PER00806	Yorkshire Terrier	M	NA
+PER00816	Yorkshire Terrier	M	NA
+YorkshireTerrier01	Yorkshire Terrier	M	NA
+YorkshireTerrier02	Yorkshire Terrier	M	NA
