@@ -5,25 +5,26 @@ set -euo pipefail
 # run_gwas.sh  —  universal one-shot GWAS runner
 #
 # Reuses genotypes + kinship built by dog_mitf_gwas_project.
-# Builds phenotype from ANY standard lookup, runs GEMMA, plots, reports.
+# Builds phenotype from ANY standard lookup, runs GEMMA, plots,
+# reports top hits, and writes a top-100 BED file.
 #
 # Usage (from the repo root):
-#   bash run_gwas.sh <lookup_file_in_metadata> <trait_name>
+#   bash scripts/run_gwas.sh <lookup_file_in_metadata> <trait_name>
 # Example:
-#   bash run_gwas.sh phenotype_lookup_earlength.tsv ear_length
+#   bash scripts/run_gwas.sh phenotype_lookup_brindle.tsv brindle
 #
 # The lookup must live in metadata/ and have columns:
 #   VCF_ID  Breed  Sex  phenotype     (phenotype: 2=case, 1=control, NA=unused)
 # ============================================================
 
 if [ "$#" -lt 2 ]; then
-  echo "Usage: bash run_gwas.sh <lookup_file_in_metadata> <trait_name>"
-  echo "Example: bash run_gwas.sh phenotype_lookup_earlength.tsv ear_length"
+  echo "Usage: bash scripts/run_gwas.sh <lookup_file_in_metadata> <trait_name>"
+  echo "Example: bash scripts/run_gwas.sh phenotype_lookup_brindle.tsv brindle"
   exit 1
 fi
 
-LOOKUP_NAME="$1"     # e.g. phenotype_lookup_earlength.tsv
-TRAIT="$2"           # e.g. ear_length  (used to name outputs)
+LOOKUP_NAME="$1"     # e.g. phenotype_lookup_brindle.tsv
+TRAIT="$2"           # e.g. brindle  (used to name outputs)
 
 PROJECT_DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )/.." && pwd )"
 cd "$PROJECT_DIR"
@@ -42,6 +43,7 @@ COVAR="$OUTDIR/covar_sex.txt"
 OUT_NAME="${TRAIT}_gwas"
 ASSOC="$OUTDIR/${OUT_NAME}.assoc.txt"
 PLOT="$OUTDIR/${TRAIT}_manhattan.png"
+BED="$OUTDIR/${TRAIT}_top100.bed"
 
 mkdir -p logs "$OUTDIR"
 LOG="logs/run_gwas_${TRAIT}.log"
@@ -83,15 +85,32 @@ echo "  variants tested:"; wc -l < "$ASSOC"
 echo ""; echo "### STAGE 4: Manhattan plot"
 Rscript scripts/08_plot_results.R "$ASSOC" "$PLOT"
 
+# ---- locate columns by name (robust to GEMMA column-order changes) ----
+CHRCOL=$(head -1 "$ASSOC" | tr '\t' '\n' | grep -n '^chr$'    | cut -d: -f1)
+PSCOL=$( head -1 "$ASSOC" | tr '\t' '\n' | grep -n '^ps$'     | cut -d: -f1)
+PWCOL=$( head -1 "$ASSOC" | tr '\t' '\n' | grep -n '^p_wald$' | cut -d: -f1)
+
 # ---- Stage 5: top hits ----
 echo ""; echo "### STAGE 5: strongest signals genome-wide"
-PWCOL=$(head -1 "$ASSOC" | tr '\t' '\n' | grep -n '^p_wald$' | cut -d: -f1)
 head -1 "$ASSOC"
 awk 'NR>1' "$ASSOC" | sort -g -k"$PWCOL" | head -10
+
+# ---- Stage 6: BED file of top 100 hits ----
+echo ""; echo "### STAGE 6: BED file of top 100 variants"
+awk -v ch="$CHRCOL" -v ps="$PSCOL" -v pw="$PWCOL" \
+    'NR>1 {print $ch"\t"$ps"\t"$pw}' "$ASSOC" \
+  | sort -g -k3,3 \
+  | head -100 \
+  | awk -v trait="$TRAIT" 'BEGIN{OFS="\t"} {print "chr"$1, $2-1, $2, trait"_rank"NR"_p"$3}' \
+  > "$BED"
+NBED=$(wc -l < "$BED")
+echo "  wrote $NBED variants to: $BED"
+echo "  first few:"; head -3 "$BED"
 
 echo ""
 echo "==================================================="
 echo "DONE  —  trait: $TRAIT  —  $(date)"
 echo "Results: $ASSOC"
 echo "Plot:    $PLOT"
+echo "BED:     $BED"
 echo "==================================================="
