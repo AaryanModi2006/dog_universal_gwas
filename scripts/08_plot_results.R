@@ -1,8 +1,7 @@
 #!/usr/bin/env Rscript
 # 08_plot_results.R
 # Makes a Manhattan plot from a GEMMA .assoc.txt file, using base R only
-# (no extra packages to install). Also highlights the MITF region and prints
-# the strongest hits there.
+# (no extra packages to install), and prints the strongest hits.
 #
 # Usage:
 #   Rscript 08_plot_results.R <assoc_file> <output_png>
@@ -18,12 +17,11 @@ cat("### Reading:", assoc_file, "\n")
 d <- read.table(assoc_file, header = TRUE, stringsAsFactors = FALSE)
 
 # GEMMA assoc columns include: chr, rs, ps, ... p_wald
-# Keep only what we need and drop any rows with missing p-values.
 d <- d[, c("chr", "ps", "p_wald")]
 d <- d[!is.na(d$p_wald) & d$p_wald > 0, ]
 d$logp <- -log10(d$p_wald)
 
-# chromosomes should be numeric now (script 05 stripped 'chr'); coerce safely
+# chromosomes should be numeric now; coerce safely
 d$chr <- suppressWarnings(as.numeric(d$chr))
 d <- d[!is.na(d$chr), ]
 d <- d[order(d$chr, d$ps), ]
@@ -41,7 +39,7 @@ for (i in seq_along(chroms)) {
   offset <- offset + max(d$ps[sel]) + 1e6   # small gap between chromosomes
 }
 
-# Bonferroni threshold the paper used (~8.46 on -log10 scale)
+# Bonferroni threshold (~8.46 on -log10 scale)
 thresh <- 8.46
 
 # ---- draw ----
@@ -52,11 +50,7 @@ plot(d$xpos, d$logp, pch = 20, cex = 0.4, col = cols,
      xlab = "Chromosome", ylab = "-log10(p)", xaxt = "n",
      main = basename(assoc_file))
 axis(1, at = ticks, labels = chroms, cex.axis = 0.7)
-abline(h = thresh, col = "red", lty = 2)
-
-# highlight the MITF region on chr20 in red (harmless for non-spotting traits)
-mitf <- d$chr == 20 & d$ps >= 21786368 & d$ps <= 21869849
-points(d$xpos[mitf], d$logp[mitf], pch = 20, cex = 0.9, col = "red")
+abline(h = thresh, col = "red", lty = 2)   # genome-wide significance threshold
 invisible(dev.off())
 
 # ---- report the top hits genome-wide ----
